@@ -28,7 +28,7 @@ export function WorkerCarPage({
   onDeleteDamages,
 }: WorkerCarPageProps) {
   return (
-    <main className="page worker-detail">
+    <main className="page car-detail-page worker-detail">
       <PageHeader
         onBack={onBack}
         action={<Button icon="check" variant="primary" onClick={onTakeOver}>Prevziať</Button>}

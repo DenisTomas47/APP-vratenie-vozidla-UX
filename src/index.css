@@ -237,6 +237,8 @@ h3 {
   margin-top: 48px;
 }
 
+.car-details > * { min-width: 0; }
+.car-details h2, .car-details p { overflow-wrap: anywhere; }
 .detail-car-image { width: 100%; height: 160px; object-fit: contain; }
 .car-details h2 { margin-bottom: 8px; }
 .car-details p { color: #757575; font-size: 16px; line-height: 1.4; }
@@ -502,6 +504,13 @@ textarea { min-height: 96px; resize: vertical; line-height: 1.4; }
   .detail-car-image { height: 240px; }
   .success-page .car-details { flex-direction: row; }
   .review-list > div { grid-template-columns: 190px 1fr; }
+}
+
+@media (min-width: 900px) {
+  .page.car-detail-page { width: min(100%, 1100px); }
+  .car-detail-page .car-details { gap: clamp(32px, 6vw, 72px); }
+  .car-detail-page .detail-car-image { height: min(36vw, 420px); }
+  .car-detail-page .stack-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 420px) {

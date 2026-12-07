@@ -26,7 +26,7 @@ export function CustomerCarPage({
   onNewReport,
 }: CustomerCarPageProps) {
   return (
-    <main className={isSuccessView ? 'page success-page' : 'page'}>
+    <main className={`page car-detail-page${isSuccessView ? ' success-page' : ''}`}>
       <PageHeader
         onBack={onBack}
         action={
